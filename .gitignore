@@ -1,0 +1,5 @@
+node_modules/
+bench/raw/
+*.log
+.env
+.DS_Store
