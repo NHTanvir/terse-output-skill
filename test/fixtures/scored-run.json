@@ -1,0 +1,19 @@
+{
+  "skill_version": "0.1.0",
+  "provider": "anthropic",
+  "model": "fixture-model",
+  "date": "2026-01-01",
+  "prompts": [
+    { "id": "a", "prompt": "q1", "must_include": ["git stash"] },
+    { "id": "b", "prompt": "q2", "must_include": ["lsof", "8080"] },
+    { "id": "c", "prompt": "q3", "must_include": ["reflog"] }
+  ],
+  "rows": [
+    { "id": "a", "arm": "concise", "output_tokens": 100, "text": "Run git stash." },
+    { "id": "b", "arm": "concise", "output_tokens": 200, "text": "Use lsof -i :8080." },
+    { "id": "c", "arm": "concise", "output_tokens": 300, "text": "Check the reflog." },
+    { "id": "a", "arm": "skill", "output_tokens": 50, "text": "GIT STASH it." },
+    { "id": "b", "arm": "skill", "output_tokens": 80, "text": "lsof -i :8080" },
+    { "id": "c", "arm": "skill", "output_tokens": 90, "text": "Use git log." }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "terse-output-skill",
+  "version": "0.1.0",
+  "description": "A Markdown agent skill that makes AI coding agents answer in short, plain English with no filler.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/terse-output-skill.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "skills/",
+    "dist/",
+    "src/",
+    "scripts/"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint:md": "markdownlint-cli2",
+    "bench": "node bench/run.mjs",
+    "score": "node bench/score.mjs"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}

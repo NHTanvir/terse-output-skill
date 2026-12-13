@@ -1,0 +1,38 @@
+[
+  {
+    "id": "agents",
+    "file": "AGENTS.block.md",
+    "pasteInto": "AGENTS.md",
+    "agents": ["Codex CLI", "any agent that reads AGENTS.md"],
+    "header": "## Terse output"
+  },
+  {
+    "id": "claude",
+    "file": "CLAUDE.block.md",
+    "pasteInto": "CLAUDE.md",
+    "agents": ["Claude Code"],
+    "header": "## Terse output"
+  },
+  {
+    "id": "gemini",
+    "file": "GEMINI.block.md",
+    "pasteInto": "GEMINI.md",
+    "agents": ["Gemini CLI"],
+    "header": "## Terse output"
+  },
+  {
+    "id": "copilot",
+    "file": "copilot-instructions.block.md",
+    "pasteInto": ".github/copilot-instructions.md",
+    "agents": ["GitHub Copilot"],
+    "header": "## Terse output"
+  },
+  {
+    "id": "cursor",
+    "file": "terse-output.mdc",
+    "pasteInto": ".cursor/rules/terse-output.mdc",
+    "agents": ["Cursor"],
+    "frontmatter": "---\ndescription: Answer in short, plain English with no filler.\nglobs:\nalwaysApply: true\n---\n",
+    "header": "# Terse output"
+  }
+]
