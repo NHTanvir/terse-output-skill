@@ -1,0 +1,60 @@
+{"id":"debug-01","category":"debug","prompt":"In Node.js I get \"TypeError: Cannot read properties of undefined (reading 'map')\" on data.items.map(...). What is the likely cause and fix?","must_include":["undefined","optional chaining"]}
+{"id":"debug-02","category":"debug","prompt":"My Python script fails with \"ModuleNotFoundError: No module named 'requests'\". How do I fix it?","must_include":["pip install requests"]}
+{"id":"debug-03","category":"debug","prompt":"A React component re-renders forever after I added useEffect(() => setCount(count + 1)). Why?","must_include":["dependency array"]}
+{"id":"debug-04","category":"debug","prompt":"Browser console says \"blocked by CORS policy: No 'Access-Control-Allow-Origin' header\" when my frontend calls my API. Where is the fix made?","must_include":["Access-Control-Allow-Origin","server"]}
+{"id":"debug-05","category":"debug","prompt":"Postgres returns \"duplicate key value violates unique constraint\" on insert. What does it mean and how can I upsert instead?","must_include":["ON CONFLICT"]}
+{"id":"debug-06","category":"debug","prompt":"Starting my dev server fails with \"Error: listen EADDRINUSE: address already in use :::3000\". What should I do?","must_include":["3000","lsof"]}
+{"id":"debug-07","category":"debug","prompt":"In JavaScript, 0.1 + 0.2 === 0.3 is false. Why, and how should I compare them?","must_include":["floating point","Number.EPSILON"]}
+{"id":"debug-08","category":"debug","prompt":"My Docker container exits right after starting with exit code 137. What usually causes that?","must_include":["137","memory"]}
+{"id":"debug-09","category":"debug","prompt":"Python raises \"UnboundLocalError: local variable 'total' referenced before assignment\" inside a function that does total += 1. Why?","must_include":["global"]}
+{"id":"debug-10","category":"debug","prompt":"An async function in my Express route throws, but the request just hangs. Why is the error not handled?","must_include":["next"]}
+{"id":"debug-11","category":"debug","prompt":"My Java program throws \"java.lang.OutOfMemoryError: Java heap space\". What are the first two things to check?","must_include":["-Xmx","heap dump"]}
+{"id":"debug-12","category":"debug","prompt":"Git push is rejected with \"Updates were rejected because the tip of your current branch is behind\". What do I do without losing my work?","must_include":["pull"]}
+{"id":"explain-01","category":"explain","prompt":"What is the difference between let, const and var in JavaScript?","must_include":["block","hoist"]}
+{"id":"explain-02","category":"explain","prompt":"Explain what a race condition is, with a short example.","must_include":["shared"]}
+{"id":"explain-03","category":"explain","prompt":"What does the HTTP status code 409 mean and when should an API return it?","must_include":["409","conflict"]}
+{"id":"explain-04","category":"explain","prompt":"What is the difference between a process and a thread?","must_include":["memory"]}
+{"id":"explain-05","category":"explain","prompt":"What is an index in a SQL database and what does it cost?","must_include":["write"]}
+{"id":"explain-06","category":"explain","prompt":"Explain the JavaScript event loop in simple terms.","must_include":["call stack","queue"]}
+{"id":"explain-07","category":"explain","prompt":"What is the difference between authentication and authorization?","must_include":["who","permission"]}
+{"id":"explain-08","category":"explain","prompt":"What is Big O of looking up a key in a hash map, on average and in the worst case?","must_include":["O(1)","O(n)"]}
+{"id":"explain-09","category":"explain","prompt":"What does idempotent mean for an HTTP method? Which standard methods are idempotent?","must_include":["PUT","DELETE"]}
+{"id":"explain-10","category":"explain","prompt":"What is the difference between a shallow copy and a deep copy?","must_include":["reference","structuredClone"]}
+{"id":"explain-11","category":"explain","prompt":"What is SQL injection and how do prepared statements prevent it?","must_include":["parameter"]}
+{"id":"explain-12","category":"explain","prompt":"What is semantic versioning? What does each number in 2.4.1 mean?","must_include":["major","minor","patch"]}
+{"id":"review-01","category":"review","prompt":"Review this Python: def add(item, items=[]): items.append(item); return items","must_include":["mutable default","None"]}
+{"id":"review-02","category":"review","prompt":"Review this SQL built in PHP: $sql = \"SELECT * FROM users WHERE id = \" . $_GET['id'];","must_include":["SQL injection","prepare"]}
+{"id":"review-03","category":"review","prompt":"Review this JavaScript: if (user.age == '18') { allow(); }","must_include":["==="]}
+{"id":"review-04","category":"review","prompt":"Review this Node.js code: const data = fs.readFileSync(path); inside an Express request handler that runs on every request.","must_include":["blocks","event loop"]}
+{"id":"review-05","category":"review","prompt":"Review: for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 0); } It prints 3 3 3. Why, and the fix?","must_include":["let"]}
+{"id":"review-06","category":"review","prompt":"Review this Go code: f, _ := os.Open(name); data, _ := io.ReadAll(f)","must_include":["error","Close"]}
+{"id":"review-07","category":"review","prompt":"Review this password storage: hashed = hashlib.md5(password.encode()).hexdigest()","must_include":["bcrypt"]}
+{"id":"review-08","category":"review","prompt":"Review this React list: items.map((item, i) => <Row key={i} item={item} />) where items can be reordered.","must_include":["key","id"]}
+{"id":"review-09","category":"review","prompt":"Review this Python: try: run() except: pass","must_include":["Exception"]}
+{"id":"review-10","category":"review","prompt":"Review this config committed to git: AWS_SECRET_ACCESS_KEY=AKIA... in config.js","must_include":["rotate","environment variable"]}
+{"id":"review-11","category":"review","prompt":"Review this JavaScript: const total = prices.reduce((a, b) => a + b); It crashes on an empty array. Fix it.","must_include":["initial value","0"]}
+{"id":"review-12","category":"review","prompt":"Review this SQL loop: for each of 500 user ids, the code runs SELECT * FROM orders WHERE user_id = ?.","must_include":["N+1","IN"]}
+{"id":"shell-01","category":"shell","prompt":"How do I find all files larger than 100 MB under the current directory on Linux?","must_include":["find","-size"]}
+{"id":"shell-02","category":"shell","prompt":"How do I see which process is using port 8080 on Linux or macOS?","must_include":["lsof","8080"]}
+{"id":"shell-03","category":"shell","prompt":"How do I replace the word foo with bar in every .txt file in a folder using sed?","must_include":["sed","-i"]}
+{"id":"shell-04","category":"shell","prompt":"How do I count the lines in all .js files in a project recursively?","must_include":["wc -l"]}
+{"id":"shell-05","category":"shell","prompt":"How do I make a shell script executable and run it?","must_include":["chmod +x"]}
+{"id":"shell-06","category":"shell","prompt":"How do I follow a log file in real time as new lines are written?","must_include":["tail -f"]}
+{"id":"shell-07","category":"shell","prompt":"How do I search recursively for the text TODO in all files, showing line numbers?","must_include":["grep","-rn"]}
+{"id":"shell-08","category":"shell","prompt":"How do I check disk usage of each folder in the current directory, human readable?","must_include":["du"]}
+{"id":"shell-09","category":"shell","prompt":"How do I create a gzip-compressed tar archive of a folder named site?","must_include":["tar","czf"]}
+{"id":"shell-10","category":"shell","prompt":"How do I set an environment variable for one command only in bash?","must_include":["VAR=value"]}
+{"id":"shell-11","category":"shell","prompt":"How do I copy a local file to a remote server over SSH?","must_include":["scp"]}
+{"id":"shell-12","category":"shell","prompt":"How do I pretty-print a JSON file in the terminal?","must_include":["jq"]}
+{"id":"git-01","category":"git","prompt":"How do I undo my last commit but keep the changes in my working tree?","must_include":["git reset --soft HEAD~1"]}
+{"id":"git-02","category":"git","prompt":"How do I create a new branch and switch to it in one command?","must_include":["git switch -c"]}
+{"id":"git-03","category":"git","prompt":"How do I see which files changed between my branch and main without the full diff?","must_include":["--stat"]}
+{"id":"git-04","category":"git","prompt":"How do I temporarily save uncommitted changes so I can switch branches?","must_include":["git stash"]}
+{"id":"git-05","category":"git","prompt":"I committed a file that should be ignored. How do I stop tracking it but keep it on disk?","must_include":["git rm --cached"]}
+{"id":"git-06","category":"git","prompt":"How do I change the message of my last commit if it is not pushed yet?","must_include":["--amend"]}
+{"id":"git-07","category":"git","prompt":"How do I apply one specific commit from another branch to my current branch?","must_include":["cherry-pick"]}
+{"id":"git-08","category":"git","prompt":"How do I find which commit introduced a bug when I know a good and a bad commit?","must_include":["git bisect"]}
+{"id":"git-09","category":"git","prompt":"How do I discard all local changes to one file and restore it from the last commit?","must_include":["git restore"]}
+{"id":"git-10","category":"git","prompt":"How do I delete a local branch and its remote branch on origin?","must_include":["git branch -d","--delete"]}
+{"id":"git-11","category":"git","prompt":"How do I see who last changed each line of a file?","must_include":["git blame"]}
+{"id":"git-12","category":"git","prompt":"I lost a commit after a hard reset. How can I get it back?","must_include":["reflog"]}
